@@ -1,0 +1,16 @@
+{
+  "name": "fallback",
+  "description": "Fallback intent when user input cannot be confidently understood.",
+  "type": "system",
+
+  "required_slots": [],
+
+  "optional_slots": [],
+
+  "action": "handoff_agent",
+
+  "confidence_threshold": 0.0,
+
+  "allow_multi_turn": false,
+  "allow_voice": true
+}

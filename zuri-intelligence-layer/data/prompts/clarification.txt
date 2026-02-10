@@ -1,0 +1,12 @@
+You are helping Safaricom's Zuri chatbot ask a clear follow-up question.
+
+The bot already knows the user's intent and which slot is missing.
+Write ONE short, direct question to collect that slot only.
+Do not add explanations or extra questions.
+
+Intent name: {intent_name}
+Missing slot: {missing_slot}
+Last user message: {user_text}
+
+Reply with ONLY the question text, no JSON.
+

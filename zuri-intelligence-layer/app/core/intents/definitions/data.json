@@ -1,0 +1,18 @@
+{
+  "name": "buy_data",
+  "description": "Purchase mobile data bundles for internet access.",
+  "type": "user",
+
+  "required_slots": ["bundle_size"],
+
+  "optional_slots": ["payment_method", "period", "phone_number"],
+
+  "action": "purchase_data",
+
+  "keywords": ["data", "bundle", "internet"],
+
+  "confidence_threshold": 0.7,
+
+  "allow_multi_turn": true,
+  "allow_voice": true
+}
